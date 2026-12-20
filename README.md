@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/logo.svg" width="96" alt="Cursed Survival Rarity Outline Fix logo"></p>
-
 # Cursed Survival Rarity Outline Fix
 
 Dropped loot in **Cursed Survival** shows its rarity colour again, a mod for **Black Ops 7 Zombies** made for **Kronos**.
